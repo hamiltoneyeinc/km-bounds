@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Exact Censoring Non-Identifiability in Reconstructed Kaplan-Meier Survival Analyses: Formal Proofs in Lean 4 and Empirical Audit of Published Curves"
+message: "If you use KM-Bounds, its Lean 4 proofs, or its replayable witness tables, please cite this preprint."
+type: software
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    orcid: "https://orcid.org/0009-0007-5367-8615"
+    email: "christopherhamiltonresearch@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: Apache-2.0
+repository-code: "https://github.com/hamiltoneyeinc/km-bounds"
+keywords:
+  - Kaplan-Meier
+  - survival analysis
+  - non-identifiability
+  - IPD reconstruction
+  - Lean 4
+  - constraint programming
+  - interval arithmetic
+  - biostatistics

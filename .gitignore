@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+monetization.json
+launch_pack.json

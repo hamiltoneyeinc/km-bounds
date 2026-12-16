@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.1",
+  "pmc_audits": [
+    {
+      "comp_id": "PMC13839137_fig2b_sglt2i_af",
+      "title": "SGLT2i vs Control after AF Catheter Ablation (Post-30d Landmark)",
+      "citation": "Awashra et al. (2027), Endocrinology, Diabetes & Metabolism, PMC13839137, DOI: 10.1002/edm2.70357, Fig. 2(b)",
+      "published_logrank_p": 0.038,
+      "arm0_name": "Control",
+      "arm1_name": "SGLT2i",
+      "n_arm0": 168,
+      "n_arm1": 170,
+      "n_total": 338,
+      "risk_checkpoints_count": 12,
+      "baseline_minimax_raw": {
+        "logrank_p": 0.0555183388551,
+        "Z_signed": 1.9148,
+        "hr_efron": 0.602,
+        "hr_efron_ci95": [
+          0.3555,
+          1.0195
+        ],
+        "events": [
+          35,
+          23
+        ],
+        "max_dev_vs_raw_pp": [
+          3.681,
+          0.581
+        ]
+      },
+      "zero_curve_error_bounds": {
+        "p_min_arb": 0.047581973727772967,
+        "p_max_arb": 0.0555183388550554,
+        "published_p_contained": false,
+        "delta_Z": 0.06629,
+        "flips_0_05": true
+      },
+      "raw_envelope_bounds": {
+        "0.75pp": {
+          "eps_raw_pp": 0.75,
+          "p_min_arb": 0.02245264212925709,
+          "p_max_arb": 0.5491504917898187,
+          "max_arb_rad": 2.4041804232371514e-41,
+          "Z_at_min_p": 2.28262,
+          "Z_at_max_p": -0.59903,
+          "hr_efron_at_min_p": 0.5459,
+          "hr_ci_at_min_p": [
+            0.3218,
+            0.9263
+          ],
+          "hr_efron_at_max_p": 1.4777,
+          "hr_ci_at_max_p": [
+            0.964,
+            2.265
+          ],
+          "max_raw_dev_pp_min_p": [
+            0.6246,
+            0.7089
+          ],
+          "max_raw_dev_pp_max_p": [
+            0.6246,
+            0.6338
+          ],
+          "events_min_p": [
+            38,
+            22
+          ],
+          "events_max_p": [
+            38,
+            54
+          ],
+          "published_p_contained": true,
+          "flips_0_05": true
+        }
+      }
+    },
+    {
+      "comp_id": "PMC13050068_fig5a_subtotal_vs_thym",
+      "title": "Subtotal Thymectomy vs Thymomectomy Overall Survival",
+      "citation": "Taje et al. (2026), JTO Clinical and Research Reports, PMC13050068, DOI: 10.1016/j.jtocrr.2026.100954, Fig. 5(A)",
+      "published_logrank_p": 0.029,
+      "arm0_name": "Subtotal thymectomy",
+      "arm1_name": "Thymomectomy",
+      "n_arm0": 107,
+      "n_arm1": 105,
+      "n_total": 212,
+      "risk_checkpoints_count": 11,
+      "baseline_minimax_raw": {
+        "logrank_p": 0.00825994820155,
+        "Z_signed": -2.64126,
+        "hr_efron": 5.1647,
+        "hr_efron_ci95": [
+          1.3569,
+          19.6578
+        ],
+        "events": [
+          5,
+          9
+        ],
+        "max_dev_vs_raw_pp": [
+          0.493,
+          0.493
+        ]
+      },
+      "zero_curve_error_bounds": {
+        "p_min_arb": 0.006879550538036295,
+        "p_max_arb": 0.01446917809478775,
+        "published_p_contained": false,
+        "delta_Z": 0.25722,
+        "flips_0_05": false
+      },
+      "raw_envelope_bounds": {
+        "1.25pp": {
+          "eps_raw_pp": 1.25,
+          "p_min_arb": 1.9302914979130566e-06,
+          "p_max_arb": 0.09997978964551008,
+          "max_arb_rad": 1.1014379210274747e-41,
+          "Z_at_min_p": -4.76059,
+          "Z_at_max_p": -1.64495,
+          "hr_efron_at_min_p": 17.5606,
+          "hr_ci_at_min_p": [
+            4.7327,
+            65.1585
+          ],
+          "hr_efron_at_max_p": 2.5996,
+          "hr_ci_at_max_p": [
+            0.8026,
+            8.4198
+          ],
+          "max_raw_dev_pp_min_p": [
+            0.6096,
+            1.0887
+          ],
+          "max_raw_dev_pp_max_p": [
+            0.993,
+            0.9081
+          ],
+          "events_min_p": [
+            5,
+            14
+          ],
+          "events_max_p": [
+            6,
+            7
+          ],
+          "published_p_contained": true,
+          "flips_0_05": true
+        },
+        "1.50pp": {
+          "eps_raw_pp": 1.5,
+          "p_min_arb": 2.4842761770405494e-07,
+          "p_max_arb": 0.15186024741437346,
+          "max_arb_rad": 1.6734369979677654e-41,
+          "Z_at_min_p": -5.15888,
+          "Z_at_max_p": -1.43299,
+          "hr_efron_at_min_p": 27.7069,
+          "hr_ci_at_min_p": [
+            6.5366,
+            117.4426
+          ],
+          "hr_efron_at_max_p": 2.3317,
+          "hr_ci_at_max_p": [
+            0.7124,
+            7.6316
+          ],
+          "max_raw_dev_pp_min_p": [
+            1.3811,
+            1.3565
+          ],
+          "max_raw_dev_pp_max_p": [
+            1.2059,
+            1.4813
+          ],
+          "events_min_p": [
+            4,
+            14
+          ],
+          "events_max_p": [
+            6,
+            7
+          ],
+          "published_p_contained": true,
+          "flips_0_05": true
+        }
+      }
+    },
+    {
+      "comp_id": "bonner_cran_ipdfromkm",
+      "title": "Bonner NEJM 2006 (CRAN IPDfromKM Canonical Digitized Coordinates)",
+      "citation": "Bonner et al. (2006), NEJM 354:567-578; CRAN IPDfromKM Radiationdata (Liu et al., 2021)",
+      "published_logrank_p": 0.0112,
+      "arm0_name": "Radiotherapy",
+      "arm1_name": "RT + Cetuximab",
+      "n_arm0": 213,
+      "n_arm1": 211,
+      "n_total": 424,
+      "risk_checkpoints_count": 6,
+      "baseline_minimax_raw": {
+        "logrank_p": 0.0103973553203,
+        "Z_signed": 2.56233,
+        "hr_efron": 0.715,
+        "hr_efron_ci95": [
+          0.5514,
+          0.9271
+        ],
+        "events": [
+          130,
+          102
+        ],
+        "max_dev_vs_raw_pp": [
+          1.1,
+          0.794
+        ]
+      },
+      "zero_curve_error_bounds": {
+        "p_min_arb": 0.009019672908123921,
+        "p_max_arb": 0.0109746523583003,
+        "published_p_contained": false,
+        "delta_Z": 0.0678,
+        "flips_0_05": false
+      },
+      "raw_envelope_bounds": {
+        "1.50pp": {
+          "eps_raw_pp": 1.5,
+          "p_min_arb": 0.0013528309930045048,
+          "p_max_arb": 0.05423605813618309,
+          "max_arb_rad": 8.18673754616943e-42,
+          "Z_at_min_p": 3.20453,
+          "Z_at_max_p": 1.92495,
+          "hr_efron_at_min_p": 0.6566,
+          "hr_ci_at_min_p": [
+            0.5054,
+            0.853
+          ],
+          "hr_efron_at_max_p": 0.7754,
+          "hr_ci_at_max_p": [
+            0.5969,
+            1.0072
+          ],
+          "max_raw_dev_pp_min_p": [
+            1.4074,
+            1.377
+          ],
+          "max_raw_dev_pp_max_p": [
+            1.3834,
+            1.3746
+          ],
+          "events_min_p": [
+            130,
+            99
+          ],
+          "events_max_p": [
+            123,
+            104
+          ],
+          "published_p_contained": true,
+          "flips_0_05": true
+        },
+        "2.00pp": {
+          "eps_raw_pp": 2.0,
+          "p_min_arb": 0.0006740075618246476,
+          "p_max_arb": 0.07635254607830906,
+          "max_arb_rad": 1.1532161152436653e-41,
+          "Z_at_min_p": 3.39994,
+          "Z_at_max_p": 1.77225,
+          "hr_efron_at_min_p": 0.6417,
+          "hr_ci_at_min_p": [
+            0.4946,
+            0.8325
+          ],
+          "hr_efron_at_max_p": 0.79,
+          "hr_ci_at_max_p": [
+            0.607,
+            1.0281
+          ],
+          "max_raw_dev_pp_min_p": [
+            1.8266,
+            1.8238
+          ],
+          "max_raw_dev_pp_max_p": [
+            1.8495,
+            1.8102
+          ],
+          "events_min_p": [
+            133,
+            99
+          ],
+          "events_max_p": [
+            113,
+            109
+          ],
+          "published_p_contained": true,
+          "flips_0_05": true
+        }
+      }
+    }
+  ]
+}

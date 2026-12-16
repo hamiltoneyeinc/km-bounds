@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KM-Bounds: Exact Censoring Non-Identifiability in Reconstructed Kaplan&ndash;Meier Survival Analyses &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Open-source preprint (not yet peer reviewed): 11 Lean 4.33.1 theorems, smooth 5-tick tie-free opposite-winner witness, 19-cohort zero-error audit, and CP-SAT + Arb raw-figure audits.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="KM-Bounds: Identical Kaplan-Meier Curves, Opposite Significant Winners">
+  <meta property="og:description" content="Exact censoring non-identifiability in reconstructed Kaplan-Meier survival analyses proved in Lean 4.33.1 and audited via OR-Tools CP-SAT + Arb across 19 cohorts and published curves.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/proof_card_km_bounds.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/kernel-hack-audit-20261216/">KernelHackAudit</a>
+        <a href="/posts/km-bounds-20261216/" aria-current="page">KM-Bounds</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Preprint v1.0.0</span> &middot;
+      Biostatistics &amp; Meta-Research (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + CP-SAT + Arb
+    </div>
+    <h1>Exact Censoring Non-Identifiability in Reconstructed Kaplan&ndash;Meier Survival Analyses</h1>
+    <p class="lead">
+      <strong>KM-Bounds</strong> proves mathematically (in Lean 4.33.1) and demonstrates empirically that two-arm
+      survival statistics reconstructed from published Kaplan&ndash;Meier curves and risk tables are
+      <strong>structurally non-identifiable even at 0.0000 curve error</strong>, and ships an open-source (Apache-2.0)
+      auditor computing replayable admissible <code>[p_min, p_max]</code> and <code>[HR_min, HR_max]</code> ranges.
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review &amp; Scope Notice:</strong> This manuscript is a <strong>preprint &mdash; not yet peer reviewed</strong>.
+        All results apply strictly to <strong>secondary survival reconstructions</strong> built solely from published
+        aggregate Kaplan&ndash;Meier graphics and risk tables; they do not question primary clinical trials analyzed
+        from original patient-level records.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="proof_card_km_bounds.png" alt="KM-Bounds visual proof card showing identical Kaplan-Meier curves reversing winners and four real-data admissible p-value intervals crossing 0.05" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
+      <h2>Key Verified Results</h2>
+      <ul>
+        <li><strong>Lean 4.33.1 opposite-winner theorem (11 theorems, standard axioms only, <code>leanchecker</code> exit 0):</strong> Two datasets (<code>N = 100</code>/arm) with strictly identical KM curves at every <code>t &isin; Q</code>, identical risk tables, and identical event totals reverse winners from <code>p = 0.0022</code> (Arm 1) to <code>p = 2.07 &times; 10<sup>-7</sup></code> (Arm 0).</li>
+        <li><strong>Smooth 5-tick tie-free corollary (<code>N = 500</code>/arm):</strong> With risk table <code>500 &rarr; 379 &rarr; 258 &rarr; 137 &rarr; 16</code>, <code>268</code> distinct event times, <code>0</code> ties, and <code>0.0000</code> curve error, admissible datasets still flip from <code>p = 0.0211</code> (Efron <code>HR = 0.751</code>) to <code>p = 0.0279</code> (<code>HR = 1.310</code>).</li>
+        <li><strong>19 canonical independent-subject survival cohorts (exact <code>0.0000</code> curve error):</strong> Median 5-tick ambiguity <code>&Delta;Z = 0.2255</code> (up to <code>0.7583</code> in <code>KMsurv/kidney</code>), with Mayo Clinic <code>flchain</code> (<code>N = 7,874</code>, true <code>p = 0.05072</code>) crossing <code>&alpha; = 0.05</code> (<code>[0.04273, 0.05597]</code>) at zero pixel error.</li>
+        <li><strong>Raw-figure CP-SAT + Arb audits (verified inner bounds, Arb radius &lt; 10<sup>-40</sup>):</strong> All three published comparisons contain their published <code>p</code>-value and cross <code>&alpha; = 0.05</code> via replayable integer IPD tables: <code>PMC13839137</code> (<code>0.75 pp</code>: <code>p &isin; [0.0225, 0.5492]</code>, Efron HR <code>0.546</code> vs. <code>1.478</code>), <code>PMC13050068</code> Subtotal vs. Thymomectomy (<code>1.25 pp</code>: <code>p &isin; [0.0000, 0.1000]</code>), and Bonner <em>NEJM</em> 2006 / CRAN <code>IPDfromKM</code> (<code>1.50 pp</code>: <code>p &isin; [0.0014, 0.0542]</code>).</li>
+        <li><strong>Reporting remedy:</strong> Moving from 5-tick to 20-tick risk tables reduces median zero-error <code>&Delta;Z</code> by <code>46.5%</code>; publishing interval censoring counts or timestamps drives <code>&Delta;Z &rarr; 0.0000</code>.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/km-bounds">GitHub Repository (Apache-2.0)</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/km-bounds/main/paper/paper.pdf">Preprint PDF (6 pages)</a> &middot;
+        <span data-doi-slot="km-bounds"><a href="https://doi.org/{DOI}">Zenodo DOI ({DOI})</a></span>
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>

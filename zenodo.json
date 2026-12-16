@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "title": "Exact Censoring Non-Identifiability in Reconstructed Kaplan-Meier Survival Analyses: Formal Proofs in Lean 4 and Empirical Audit of Published Curves",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Preprint (not yet peer reviewed). Proves structural censoring non-identifiability of two-arm survival tests reconstructed from arm-wise Kaplan-Meier curves and risk tables even at 0.0000 curve error. Includes 11 Lean 4.33.1 theorems (standard axioms only, leanchecker exit 0), a smooth 5-tick tie-free opposite-winner witness (N=500/arm), a zero-curve-error audit of 19 canonical independent-subject survival cohorts (Mayo Clinic flchain crosses alpha=0.05 at 0.00 pp error), raw-figure OR-Tools CP-SAT + Arb inner-bound audits on PMC13839137, PMC13050068, and CRAN IPDfromKM Bonner NEJM 2006, replayable integer witness tables, and independent clean-room verification receipts.",
+    "creators": [
+      {
+        "name": "Hamilton, Christopher",
+        "orcid": "0009-0007-5367-8615"
+      }
+    ],
+    "access_right": "open",
+    "license": "apache-2.0",
+    "version": "1.0.0",
+    "language": "eng",
+    "keywords": [
+      "Kaplan-Meier",
+      "survival analysis",
+      "censoring non-identifiability",
+      "IPDfromKM",
+      "Lean 4",
+      "OR-Tools CP-SAT",
+      "Arb interval arithmetic",
+      "meta-research"
+    ],
+    "notes": "Preprint (not yet peer reviewed). Scope strictly covers secondary survival reconstructions from published aggregate Kaplan-Meier graphics and risk tables, not primary clinical trials analyzed from patient-level IPD."
+  }
+}

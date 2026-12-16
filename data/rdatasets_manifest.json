@@ -1,0 +1,162 @@
+[
+  {
+    "pkg": "survival",
+    "name": "flchain",
+    "file": "survival__flchain.csv",
+    "bytes": 336493,
+    "sha256": "a96bcc58addb4c127e5012c5974aec8c7daf66123ddb104f309a78f158daa563",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/flchain.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "pbc",
+    "file": "survival__pbc.csv",
+    "bytes": 32887,
+    "sha256": "797ea9b6abfec34297ef07f361a2e0bfdd90c3c2def180adf8547ea30e75b613",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/pbc.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "rotterdam",
+    "file": "survival__rotterdam.csv",
+    "bytes": 156609,
+    "sha256": "62703670d3be5d49c5476fb7131b020bdca9f1c25bb4522fd6abe8f9dab61f1b",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/rotterdam.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "gbsg",
+    "file": "survival__gbsg.csv",
+    "bytes": 24052,
+    "sha256": "9fa0fef0575d04d3273869be28405307f1b02993751498e8a0c844541cccd5d9",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/gbsg.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "diabetic",
+    "file": "survival__diabetic.csv",
+    "bytes": 13543,
+    "sha256": "0522ae143921ff8c9bdbbe8e32385c9106c26002439fd138184433853d17b5a8",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/diabetic.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "colon",
+    "file": "survival__colon.csv",
+    "bytes": 84108,
+    "sha256": "6f3472a64f696e3195daa198f054180c3e4c66408f7fb8c548c6f4c7b8f898ee",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/colon.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "ovarian",
+    "file": "survival__ovarian.csv",
+    "bytes": 634,
+    "sha256": "4fe12ec9566848fe9760fb0d1d2ed3ded1878ee1f3250ca90c0d0e1e4dd60d63",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/ovarian.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "veteran",
+    "file": "survival__veteran.csv",
+    "bytes": 4073,
+    "sha256": "3fba5cb9b15a10ab94d54e28b54d2c39d95c27b0fcff1c57aee0eb7edfd93950",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/veteran.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "lung",
+    "file": "survival__lung.csv",
+    "bytes": 218,
+    "sha256": "aa8fb870077b7fbde5e37167ae6970ba4a430d8ccf36f101f972e9ce02218b1a",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/lung.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "aml",
+    "file": "survival__aml.csv",
+    "bytes": 242,
+    "sha256": "f0423f543f01227152eecd89911e45c09bf328d78dc63dfc060f6bf412cf7985",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/aml.csv"
+  },
+  {
+    "pkg": "survival",
+    "name": "mgus2",
+    "file": "survival__mgus2.csv",
+    "bytes": 56932,
+    "sha256": "5138ec8d8477f031f60e475c11b4fa6b048b1544682afb4fb675af74a5551567",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/survival/mgus2.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "kidney",
+    "file": "KMsurv__kidney.csv",
+    "bytes": 1390,
+    "sha256": "8ecbd76222eba9fb55c180c1ee5251063d3d14fb71adca70ab8d41b7f0713b80",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/kidney.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "larynx",
+    "file": "KMsurv__larynx.csv",
+    "bytes": 1532,
+    "sha256": "90113f673525f034ecd5a7b5c4e86fe736a530b4d2f0c82495690c9dd10fb402",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/larynx.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "bmt",
+    "file": "KMsurv__bmt.csv",
+    "bytes": 8355,
+    "sha256": "6643c86e0251f6d00e73ea4cabe3f4b702fb67fffbbb07d073c2f383122d25ff",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/bmt.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "tongue",
+    "file": "KMsurv__tongue.csv",
+    "bytes": 827,
+    "sha256": "38950e1cd853e1fd390555620657edfc2b8ef87717e9feb12e5066f645563b85",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/tongue.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "hodg",
+    "file": "KMsurv__hodg.csv",
+    "bytes": 841,
+    "sha256": "3a8dc8b76289b77958daf33f19b8ecd629607eac231f0ae42d99d27edd9a2152",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/hodg.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "alloauto",
+    "file": "KMsurv__alloauto.csv",
+    "bytes": 1373,
+    "sha256": "f43f409a99670522c2d72e92d2c0ccffcff3b55feab53edcf023a1af69c5d99a",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/alloauto.csv"
+  },
+  {
+    "pkg": "KMsurv",
+    "name": "drughiv",
+    "file": "KMsurv__drughiv.csv",
+    "bytes": 358,
+    "sha256": "fbde90f735a42ac9645c79ea03d30ebcd36379565313a3b4c6d50f2c702e3ebc",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/KMsurv/drughiv.csv"
+  },
+  {
+    "pkg": "boot",
+    "name": "melanoma",
+    "file": "boot__melanoma.csv",
+    "bytes": 5642,
+    "sha256": "a88058334680d06bb9bac458ca806f1eb67c57109a2107f4d11a4aef7476baa6",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/boot/melanoma.csv"
+  },
+  {
+    "pkg": "MASS",
+    "name": "gehan",
+    "file": "MASS__gehan.csv",
+    "bytes": 719,
+    "sha256": "b6dc0c39f7eeec171950104432525393af3950d3f2d802439f63195c2147d8a2",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/csv/MASS/gehan.csv"
+  }
+]
