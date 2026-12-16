@@ -16,7 +16,7 @@ Our paper proves that arm-wise curve and risk-table fidelity does not identify t
 
 Our manuscript explicitly scopes every finding to secondary survival reconstructions from published aggregate graphics and risk tables, never questioning primary trials analyzed from original patient-level records. To guarantee mathematical rigor without burdening clinical readers, the formal Lean 4.33.1 proof suite (11 machine-verified theorems under standard axioms only) and independent clean-room verification receipts are provided as an open-source Apache-2.0 companion appendix.
 
-This work has been staged as an open preprint (DOI: https://doi.org/{DOI}; code and witnesses at https://github.com/hamiltoneyeinc/km-bounds), is not under consideration elsewhere, and involves no human-subjects data beyond publicly archived aggregate plots and de-identified benchmark datasets. I have no conflicts of interest to declare.
+This work has been staged as an open preprint (DOI: https://doi.org/10.5281/zenodo.25271863; code and witnesses at https://github.com/hamiltoneyeinc/km-bounds), is not under consideration elsewhere, and involves no human-subjects data beyond publicly archived aggregate plots and de-identified benchmark datasets. I have no conflicts of interest to declare.
 
 Thank you for your time and consideration.
 

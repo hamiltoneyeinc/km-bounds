@@ -25,7 +25,7 @@ In a new preprint (not yet peer reviewed) and open-source tool (`km-bounds`, Apa
 
 *Scope:* This applies strictly to secondary reconstructions from aggregate KM graphics and risk tables, never to primary trials analyzed from original patient-level IPD.
 
-Preprint DOI: https://doi.org/{DOI}
+Preprint DOI: https://doi.org/10.5281/zenodo.25271863
 Code, Lean proofs & frozen witnesses (Apache-2.0): https://github.com/hamiltoneyeinc/km-bounds
 Summary: https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/
 

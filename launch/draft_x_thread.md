@@ -26,7 +26,7 @@ Reply 1 (Links + Open Tool):
 
 Open-source `km-bounds` auditor (Apache-2.0), preprint PDF (not yet peer reviewed), replayable integer witnesses, and 11 Lean 4.33.1 formal proofs (`leanchecker` exit 0):
 
-- Preprint DOI: https://doi.org/{DOI}
+- Preprint DOI: https://doi.org/10.5281/zenodo.25271863
 - Code & witnesses: https://github.com/hamiltoneyeinc/km-bounds
 - Release notes: https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/
 

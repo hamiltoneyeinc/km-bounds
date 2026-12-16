@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-5367-8615"
     email: "christopherhamiltonresearch@gmail.com"
 version: "1.0.0"
+doi: "10.5281/zenodo.25271863"
 date-released: "2026-12-16"
 license: Apache-2.0
 repository-code: "https://github.com/hamiltoneyeinc/km-bounds"

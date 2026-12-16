@@ -19,7 +19,7 @@ Hundreds of published secondary meta-analyses reconstruct synthetic individual p
 
 Again, our paper explicitly emphasizes that this is a structural identifiability limitation of secondary curve reconstruction rather than misconduct or primary-trial error, and quantifies a simple CONSORT / PRISMA-IPD fix (publishing denser risk tables cuts median zero-error ambiguity by 46.5%; publishing interval censoring counts/timestamps eliminates it completely).
 
-Preprint DOI: https://doi.org/{DOI}
+Preprint DOI: https://doi.org/10.5281/zenodo.25271863
 Open-source tool & replayable witnesses: https://github.com/hamiltoneyeinc/km-bounds
 Summary: https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/
 
